@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Agrim Vij, a computer science student and MERN stack developer.">
+  <meta name="theme-color" content="#0a1620">
+  <title>Agrim Vij | Full-Stack Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home">Agrim<span>.</span>Vij</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="eyebrow">Open to internships</p>
+          <h1>Agrim Vij</h1>
+          <p class="role">Full-stack developer in training</p>
+          <p class="lead">
+            I'm a computer science undergraduate who builds web applications with the MERN stack
+            and enjoys turning real-world problems into working software.
+          </p>
+          <div class="actions">
+            <a class="btn btn-solid" href="#projects">See my projects</a>
+            <a class="btn btn-line" href="#contact">Get in touch</a>
+          </div>
+          <ul class="stats">
+            <li><strong>8.15</strong><span>CGPA, B.Tech CSE</span></li>
+            <li><strong>2</strong><span>Full-stack MERN projects</span></li>
+            <li><strong>C++</strong><span>DSA and OOP foundation</span></li>
+          </ul>
+        </div>
+        <figure class="scene">
+          <img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 480 420%27%3E %3Cdefs%3E %3ClinearGradient id=%27sky%27 x1=%270%27 y1=%270%27 x2=%270%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%230b1d33%27/%3E%3Cstop offset=%271%27 stop-color=%27%231d4560%27/%3E%3C/linearGradient%3E %3ClinearGradient id=%27aur%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%270%27%3E%3Cstop offset=%270%27 stop-color=%27%232dd4bf%27 stop-opacity=%270%27/%3E%3Cstop offset=%27.5%27 stop-color=%27%232dd4bf%27 stop-opacity=%27.55%27/%3E%3Cstop offset=%271%27 stop-color=%27%23a78bfa%27 stop-opacity=%270%27/%3E%3C/linearGradient%3E %3C/defs%3E %3Crect width=%27480%27 height=%27420%27 fill=%27url(%23sky)%27/%3E %3Cpath d=%27M0 150 C90 80 170 190 260 120 S420 70 480 130 V210 C400 150 330 230 240 170 S80 140 0 210Z%27 fill=%27url(%23aur)%27/%3E %3Cg fill=%27%23e8f0f5%27%3E%3Ccircle cx=%2760%27 cy=%2750%27 r=%271.6%27/%3E%3Ccircle cx=%27130%27 cy=%2795%27 r=%271.2%27/%3E%3Ccircle cx=%27210%27 cy=%2740%27 r=%271.8%27/%3E%3Ccircle cx=%27290%27 cy=%2775%27 r=%271.2%27/%3E%3Ccircle cx=%27380%27 cy=%2735%27 r=%271.6%27/%3E%3Ccircle cx=%27440%27 cy=%2790%27 r=%271.2%27/%3E%3Ccircle cx=%2795%27 cy=%27140%27 r=%271%27/%3E%3Ccircle cx=%27330%27 cy=%2720%27 r=%271%27/%3E%3C/g%3E %3Cmask id=%27m%27%3E%3Crect width=%27480%27 height=%27420%27 fill=%27white%27/%3E%3Ccircle cx=%27386%27 cy=%2791%27 r=%2730%27 fill=%27black%27/%3E%3C/mask%3E%3Ccircle cx=%27370%27 cy=%27100%27 r=%2734%27 fill=%27%23f6e7b0%27 mask=%27url(%23m)%27/%3E %3Cpath d=%27M0 290 L80 190 L140 245 L235 120 L330 250 L395 195 L480 285 V420 H0Z%27 fill=%27%2324546e%27/%3E %3Cpath d=%27M235 120 L205 163 L226 155 L240 172 L258 153 L282 166Z M80 190 L60 216 L80 209 L98 220Z%27 fill=%27%23d7ecf5%27/%3E %3Cpath d=%27M0 335 L70 280 L145 322 L230 262 L320 330 L400 285 L480 335 V420 H0Z%27 fill=%27%23143447%27/%3E %3Cpath d=%27M0 385 L110 350 L210 380 L310 348 L410 378 L480 360 V420 H0Z%27 fill=%27%230a1c29%27/%3E %3Cpath d=%27M20 300 Q130 345 240 300 T460 305%27 fill=%27none%27 stroke=%27%239fb3c1%27 stroke-width=%271.2%27/%3E %3Cg%3E%3Crect x=%2762%27 y=%27318%27 width=%2711%27 height=%2713%27 fill=%27%232d7dd2%27/%3E%3Crect x=%27108%27 y=%27328%27 width=%2711%27 height=%2713%27 fill=%27%23f4f4f4%27/%3E%3Crect x=%27155%27 y=%27329%27 width=%2711%27 height=%2713%27 fill=%27%23e4572e%27/%3E%3Crect x=%27202%27 y=%27321%27 width=%2711%27 height=%2713%27 fill=%27%233bb273%27/%3E%3Crect x=%27260%27 y=%27312%27 width=%2711%27 height=%2713%27 fill=%27%23f2b705%27/%3E%3Crect x=%27312%27 y=%27318%27 width=%2711%27 height=%2713%27 fill=%27%232d7dd2%27/%3E%3Crect x=%27362%27 y=%27327%27 width=%2711%27 height=%2713%27 fill=%27%23f4f4f4%27/%3E%3Crect x=%27412%27 y=%27329%27 width=%2711%27 height=%2713%27 fill=%27%23e4572e%27/%3E%3C/g%3E %3C/svg%3E" alt="Illustration of snow-capped mountains at night under a moon and aurora, with a string of prayer flags, inspired by the Himachal Pradesh hills" width="480" height="420">
+          <figcaption>Baijnath, Himachal Pradesh, where I'm from.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block" id="about">
+      <div class="wrap">
+        <p class="kicker">Who I am</p>
+        <h2>About me</h2>
+        <div class="about-grid">
+          <div>
+            <p>
+              I'm a B.Tech student in Computer Science &amp; Engineering with a strong foundation in
+              C++, data structures and algorithms, and object-oriented programming.
+            </p>
+            <p>
+              Through academic and personal projects I've built full-stack web applications with
+              React, Node.js, Express and MongoDB. I like learning new technologies and using them
+              to solve problems people actually have.
+            </p>
+            <dl class="facts">
+              <dt>Based in</dt>
+              <dd>Baijnath, Himachal Pradesh, India</dd>
+              <dt>Core strengths</dt>
+              <dd>C++, DSA, OOP and the MERN stack</dd>
+            </dl>
+          </div>
+          <div>
+            <h3 class="mini-title">Education and learning</h3>
+            <ol class="timeline">
+              <li>
+                <time>2023 - 2027</time>
+                <strong>B.Tech Computer Science &amp; Engineering</strong>
+                <span>Guru Nanak Dev University, Amritsar. CGPA 8.15</span>
+              </li>
+              <li>
+                <time>Certification</time>
+                <strong>Object Oriented Programming in C++</strong>
+                <span>Udemy certificate covering classes, inheritance, polymorphism, abstraction and encapsulation</span>
+              </li>
+              <li>
+                <time>2022</time>
+                <strong>Class 12, HPBOSE</strong>
+                <span>Bharti Vidyapeeth Sr. Sec. School, Baijnath. 92%</span>
+              </li>
+              <li>
+                <time>2020</time>
+                <strong>Class 10, HPBOSE</strong>
+                <span>Bharti Vidyapeeth Sr. Sec. School, Baijnath. 93.71%</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="skills">
+      <div class="wrap">
+        <p class="kicker">What I work with</p>
+        <h2>Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-card">
+            <h3>Languages</h3>
+            <ul>
+              <li>C++</li>
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Frameworks and libraries</h3>
+            <ul>
+              <li>React.js</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Databases</h3>
+            <ul>
+              <li>MongoDB</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Tools</h3>
+            <ul>
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>Postman</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>CS fundamentals</h3>
+            <ul>
+              <li>Data Structures &amp; Algorithms</li>
+              <li>OOP</li>
+              <li>Operating Systems</li>
+              <li>Computer Networks</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="projects">
+      <div class="wrap">
+        <p class="kicker">Selected work</p>
+        <h2>Projects</h2>
+        <div class="cards">
+
+          <article class="card">
+            <div class="thumb">
+              <img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 400 300%27%3E %3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%230f766e%27/%3E%3Cstop offset=%271%27 stop-color=%27%230b2a3a%27/%3E%3C/linearGradient%3E%3C/defs%3E %3Crect width=%27400%27 height=%27300%27 fill=%27url(%23g)%27/%3E %3Ccircle cx=%27330%27 cy=%2760%27 r=%2770%27 fill=%27%232dd4bf%27 fill-opacity=%27.12%27/%3E %3Crect x=%27110%27 y=%27105%27 width=%27180%27 height=%27120%27 rx=%2716%27 fill=%27%23e8f0f5%27/%3E %3Cpath d=%27M160 105 V88 a10 10 0 0 1 10 -10 H230 a10 10 0 0 1 10 10 V105%27 fill=%27none%27 stroke=%27%23e8f0f5%27 stroke-width=%2712%27/%3E %3Crect x=%27110%27 y=%27150%27 width=%27180%27 height=%2710%27 fill=%27%239fd8d0%27/%3E %3Crect x=%27186%27 y=%27143%27 width=%2728%27 height=%2724%27 rx=%275%27 fill=%27%23fbbf24%27/%3E %3C/svg%3E" alt="Illustration of a briefcase representing the JobHunt job portal" width="400" height="300">
+              <span class="badge">01</span>
+            </div>
+            <div class="card-body">
+              <h3>JobHunt</h3>
+              <p>
+                A full-stack job portal with separate dashboards for job seekers and recruiters,
+                JWT login, role-based access, resume uploads and application tracking.
+              </p>
+              <ul class="stack">
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="card-links">
+                <a class="more" href="https://job-hunt-sigma-nine.vercel.app">Live demo</a>
+                <a class="more" href="https://github.com/agrim2004/Job-Hunt">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 400 300%27%3E %3Cdefs%3E%3ClinearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%271%27%3E%3Cstop offset=%270%27 stop-color=%27%234c1d95%27/%3E%3Cstop offset=%271%27 stop-color=%27%230b2a3a%27/%3E%3C/linearGradient%3E%3C/defs%3E %3Crect width=%27400%27 height=%27300%27 fill=%27url(%23g)%27/%3E %3Ccircle cx=%2770%27 cy=%27240%27 r=%2780%27 fill=%27%23a78bfa%27 fill-opacity=%27.14%27/%3E %3Crect x=%2785%27 y=%27170%27 width=%2746%27 height=%2780%27 rx=%275%27 fill=%27%239fb3c1%27/%3E %3Crect x=%27147%27 y=%27125%27 width=%2746%27 height=%27125%27 rx=%275%27 fill=%27%23c4b5fd%27/%3E %3Crect x=%27209%27 y=%27150%27 width=%2746%27 height=%27100%27 rx=%275%27 fill=%27%239fb3c1%27/%3E %3Crect x=%27271%27 y=%2785%27 width=%2746%27 height=%27165%27 rx=%275%27 fill=%27%23fbbf24%27/%3E %3Crect x=%2770%27 y=%27254%27 width=%27262%27 height=%276%27 rx=%273%27 fill=%27%23e8f0f5%27/%3E %3C/svg%3E" alt="Illustration of a bar chart representing the Expense Tracker app" width="400" height="300">
+              <span class="badge">02</span>
+            </div>
+            <div class="card-body">
+              <h3>Expense Tracker</h3>
+              <p>
+                A responsive app for managing daily spending, with secure accounts, multi-currency
+                conversion, categories, keyword search and date-range filters.
+              </p>
+              <ul class="stack">
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Express.js</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="card-links">
+                <a class="more" href="https://expense-tracker-updated-lemon.vercel.app">Live demo</a>
+                <a class="more" href="https://github.com/agrim2004/Expense_Tracker">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="contact">
+      <div class="wrap">
+        <p class="kicker">Let's talk</p>
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div>
+            <p class="contact-intro">
+              I'm open to internships and projects. Send a message and I'll reply as soon as I can.
+            </p>
+            <address>
+              <span>Email: <a href="mailto:agrimvij442@gmail.com">agrimvij442@gmail.com</a></span>
+              <span>Phone: <a href="tel:+919805331650">+91-9805331650</a></span>
+              <span><a href="https://github.com/agrim2004">GitHub</a></span>
+              <span><a href="https://linkedin.com/in/agrim-vij-986364255">LinkedIn</a></span>
+            </address>
+          </div>
+
+          <form id="contact-form" action="mailto:agrimvij442@gmail.com" method="post" enctype="text/plain" novalidate>
+            <div>
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" aria-describedby="name-error" required>
+              <p class="error" id="name-error"></p>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" aria-describedby="email-error" required>
+              <p class="error" id="email-error"></p>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="How can I help?" aria-describedby="message-error" required></textarea>
+              <p class="error" id="message-error"></p>
+            </div>
+            <button class="btn btn-solid" type="submit">Send message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 Agrim Vij. All rights reserved.</p>
+      <p><a href="#home">Back to top</a></p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+</body>
+</html>
